@@ -34,8 +34,6 @@ Leads and cost per lead by channel, with a content calendar.
 
 [![Monthly marketing report](images/monthly-marketing-report.png)](https://github.com/Chand-01/monthly-marketing-report)
 
-The sales dashboard is also a [live Google Sheet (view only)](https://docs.google.com/spreadsheets/d/16iQvU4reF0kKb7cfBnGF0-07-U4IGPOfDWo_j78sB40/edit?usp=sharing).
-
 ## Other work
 Stills and pages from my own videos and books, marked as samples.
 
