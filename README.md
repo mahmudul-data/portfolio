@@ -1,44 +1,35 @@
 # Portfolio
 
-**Mahmudul Alam, Data, Excel & Automation Specialist**
+**Mahmudul Alam**
+Data, Excel & Automation Specialist | Web Developer
 
-Clean data. Clear reports. Less manual work.
+I clean spreadsheets, build dashboards and monthly reports, and build and update websites and small web apps for small businesses.
 
-I help small businesses and factories get control of their numbers: cleaning, dashboards, monthly reports, and automation with Apps Script or Python.
+All companies and data here are fictional. The formulas and code are real.
 
-## Data and reporting samples
-Sample project - fictional data. The companies do not exist. The formulas and code are real and every total was checked against an independent calculation.
+## Websites and code
+| | |
+|---|---|
+| <a href="https://github.com/Chand-01/business-website-sample"><img src="images/business-website.png" alt="Business website"></a><br>**[Business website](https://github.com/Chand-01/business-website-sample)** ([live](https://chand-01.github.io/business-website-sample/))<br>Five pages, fast on phones, with prices and a contact form. | <a href="https://github.com/Chand-01/website-redesign-before-after"><img src="images/website-redesign.png" alt="Website update, before and after"></a><br>**[Website update, before and after](https://github.com/Chand-01/website-redesign-before-after)** ([live](https://chand-01.github.io/website-redesign-before-after/))<br>One site before and after, with measured differences. |
+| <a href="https://github.com/Chand-01/order-stock-web-app"><img src="images/order-stock-web-app.png" alt="Orders and stock web app"></a><br>**[Orders and stock web app](https://github.com/Chand-01/order-stock-web-app)** ([live](https://chand-01.github.io/order-stock-web-app/))<br>Orders, stock, low stock alerts and charts in React. | <a href="https://github.com/Chand-01/website-assistant-widget"><img src="images/website-assistant-widget.png" alt="Website assistant widget"></a><br>**[Website assistant widget](https://github.com/Chand-01/website-assistant-widget)** ([live](https://chand-01.github.io/website-assistant-widget/))<br>Answers visitors from your FAQ. AI is optional. |
+| <a href="https://github.com/Chand-01/python-product-data-extraction"><img src="images/python-product-data-extraction.png" alt="Product data extraction with Python"></a><br>**[Product data extraction with Python](https://github.com/Chand-01/python-product-data-extraction)**<br>Collects product data from a shop into Excel, with tests. |  |
 
-### [Monthly sales dashboard](https://github.com/Chand-01/monthly-sales-dashboard)
-Choose a month and see revenue, profit, target and top products. Includes an Apps Script that emails the report.
+Also: three demo online stores with 3D product views, [live here](https://mahmudul-ecommerce-demos.netlify.app).
 
-[![Monthly sales dashboard](images/monthly-sales-dashboard.png)](https://github.com/Chand-01/monthly-sales-dashboard)
+<a href="https://mahmudul-ecommerce-demos.netlify.app"><img src="images/demo-stores.png" width="480" alt="Three demo stores"></a>
 
-### [Monthly payroll sheet](https://github.com/Chand-01/monthly-payroll-sheet)
-Attendance, overtime, deductions and a payslip for every employee.
+## Data, Excel and automation
+| | |
+|---|---|
+| <a href="https://github.com/Chand-01/monthly-sales-dashboard"><img src="images/monthly-sales-dashboard.png" alt="Monthly sales dashboard"></a><br>**[Monthly sales dashboard](https://github.com/Chand-01/monthly-sales-dashboard)**<br>Choose a month and see revenue, profit, target and top products. Includes an Apps Script that emails the report. | <a href="https://github.com/Chand-01/monthly-payroll-sheet"><img src="images/monthly-payroll-sheet.png" alt="Monthly payroll sheet"></a><br>**[Monthly payroll sheet](https://github.com/Chand-01/monthly-payroll-sheet)**<br>Attendance, overtime, deductions and a payslip for every employee. |
+| <a href="https://github.com/Chand-01/factory-production-stock-report"><img src="images/factory-production-stock-report.png" alt="Factory production and stock report"></a><br>**[Factory production and stock report](https://github.com/Chand-01/factory-production-stock-report)**<br>Output, defects, late orders and reorder alerts on one page. | <a href="https://github.com/Chand-01/messy-data-cleaning"><img src="images/messy-data-cleaning.png" alt="Messy data cleaning"></a><br>**[Messy data cleaning](https://github.com/Chand-01/messy-data-cleaning)**<br>A Python script fixes a messy order export and logs every change. |
+| <a href="https://github.com/Chand-01/monthly-marketing-report"><img src="images/monthly-marketing-report.png" alt="Monthly marketing report"></a><br>**[Monthly marketing report](https://github.com/Chand-01/monthly-marketing-report)**<br>Leads and cost per lead by channel, with a content calendar. |  |
 
-[![Monthly payroll sheet](images/monthly-payroll-sheet.png)](https://github.com/Chand-01/monthly-payroll-sheet)
-
-### [Factory production and stock report](https://github.com/Chand-01/factory-production-stock-report)
-Output, defects, late orders and reorder alerts on one page.
-
-[![Factory production and stock report](images/factory-production-stock-report.png)](https://github.com/Chand-01/factory-production-stock-report)
-
-### [Messy data cleaning](https://github.com/Chand-01/messy-data-cleaning)
-A Python script fixes a messy order export and logs every change.
-
-[![Messy data cleaning](images/messy-data-cleaning.png)](https://github.com/Chand-01/messy-data-cleaning)
-
-### [Monthly marketing report](https://github.com/Chand-01/monthly-marketing-report)
-Leads and cost per lead by channel, with a content calendar.
-
-[![Monthly marketing report](images/monthly-marketing-report.png)](https://github.com/Chand-01/monthly-marketing-report)
+Every total in these workbooks was checked against a separate calculation in Python.
 
 ## Other work
 Stills and pages from my own videos and books, marked as samples.
 
-![2D animation and Shorts](images/video-samples.png)
-
-![Puzzle and activity books](images/kdp-samples.png)
-
-Web demos: [mahmudul-ecommerce-demos.netlify.app](https://mahmudul-ecommerce-demos.netlify.app)
+| | |
+|---|---|
+| ![2D animation and Shorts](images/video-samples.png) | ![Puzzle and activity books](images/kdp-samples.png) |
